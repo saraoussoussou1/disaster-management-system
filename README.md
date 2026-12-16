@@ -171,7 +171,7 @@ The `shelter_rooms` table represents rooms belonging to individual shelters.
 
 The following diagram illustrates the database entities, attributes, and relationships.
 
-
+![Disaster Management System ER Diagram](er_diagram_10_tables.png)
 
 ## Technologies Used
 
